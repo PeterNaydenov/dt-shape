@@ -1,7 +1,7 @@
 {
   "name": "dt-shape",
   "description": "Build data by using shapes",
-  "version": "4.0.1",
+  "version": "4.0.2",
   "license": "MIT",
   "author": "Peter Naydenov",
   "main": "./dist/dt-shape.umd.js",
@@ -72,7 +72,7 @@
     "diff": ">=8.0.3",
     "serialize-javascript": ">=7.0.5",
     "glob": ">=13.0.6",
-    "minimatch" : "^11.0.7"
+    "minimatch": "^11.0.7"
   },
   "c8": {
     "all": true,
