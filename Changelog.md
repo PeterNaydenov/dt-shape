@@ -2,6 +2,11 @@
 
 
 
+### 4.0.2 ( 2026-12-06)
+- [x] Dependency update. `dt-toolbox` to version 8.1.4;
+
+
+
 ### 4.0.1 ( 2026-10-17)
 - [x] Dependency update. `dt-toolbox` to version 8.1.3;
 
